@@ -22,7 +22,7 @@ function useTyping(words: string[], speed = 80, pause = 1400) {
     }
     const t = setTimeout(
       () => setText(del ? word.slice(0, text.length - 1) : word.slice(0, text.length + 1)),
-      del ? speed / 2 : speed
+      del ? speed / 2 : speed,
     );
     return () => clearTimeout(t);
   }, [text, del, i, words, speed, pause]);
@@ -141,7 +141,7 @@ export function Hero() {
           className="relative mx-auto hidden aspect-square w-full max-w-sm lg:block"
         >
           <div className="absolute inset-0 -z-10 rounded-[2.5rem] bg-gradient-to-br from-primary/50 to-accent/50 blur-2xl" />
-          <div className="animate-float relative h-full w-full overflow-hidden rounded-[2.5rem] border border-white/10 glass p-2">
+          {/* <div className="animate-float relative h-full w-full overflow-hidden rounded-[2.5rem] border border-white/10 glass p-2">
             <img
               src={new URL("../../assets/profile.jpg", import.meta.url).href}
               alt={personal.name}
@@ -149,7 +149,7 @@ export function Hero() {
               height={1024}
               className="h-full w-full rounded-[2rem] object-cover"
             />
-          </div>
+          </div> */}
         </motion.div>
       </div>
 
